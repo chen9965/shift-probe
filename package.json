@@ -1,0 +1,46 @@
+{
+  "name": "shift-probe",
+  "version": "0.1.0",
+  "description": "30-second open-source LLM API truth, anti-quantization & latency radar (CLI + MCP + shareable SVG scorecard).",
+  "keywords": [
+    "llm",
+    "ai",
+    "api-probe",
+    "benchmark",
+    "mcp",
+    "deepseek",
+    "openai",
+    "anthropic",
+    "quantization",
+    "radar"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "shift-probe": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "skills",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "start": "node dist/cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chen9965/shift-probe.git"
+  }
+}
